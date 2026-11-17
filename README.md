@@ -1,10 +1,10 @@
 # David D. Yuan — Production academic homepage
 
-The production Site contains only the academic homepage: bio, news, research, publications, and contact. It has no widget code, visitor APIs, personal hobbies, development login, or development links.
+The production site contains the academic homepage—bio, news, research, publications, and contact—with David's approved optional little things: a page slugcat, independent birds, and the dinosaur run revealed below the content. The Little things switch turns them off together and remembers the visitor's choice. Reduced-motion preferences are respected. The widget Lab, visitor APIs, development login, and development links remain private.
 
 Uses Jon Barron’s academic website template; original source and permission notice are retained in `templates/jon-barron/`.
 
-All fonts and images are included locally. The homepage has no runtime JavaScript, API calls, cookies, login, or database requirement. The separate Sites preview may still impose its own account access policy; that policy is not part of this portable page.
+All fonts and images are included locally. The academic content works without JavaScript; the optional creatures and dino run entirely in the browser. They need no backend, API calls, cookies, login, or database. Local storage remembers the switch and the dino high score. The separate Sites preview may still impose its own account access policy; that policy is not part of this portable page.
 
 ## Edit and preview
 
@@ -12,7 +12,7 @@ Edit `public/index.html` for the bio, news, and publication entries. Update both
 
 Keep News as a cumulative history in reverse chronological order: prepend new announcements and retain earlier release news unless David asks to remove an entry. The research overview belongs in the bio; the Research heading leads directly into publications. Citation details remain available per paper, without a global BibTeX download button.
 
-Run `npm ci` once, then `npm run dev` for the Cloudflare-compatible local preview on port 4318. Run `npm run check` to check local links, assets, anchors, fonts, and the academic-only boundary. `npm run build` prepares `dist/` without contacting external services.
+Run `npm ci` once, then `npm run dev` for the Cloudflare-compatible local preview on port 4318. Run `npm run check` to check local links, JavaScript imports, sprite assets, anchors, fonts, and the production boundary. `npm run build` prepares `dist/` without contacting external services.
 
 ## GitHub Pages
 
@@ -43,4 +43,6 @@ Official references: [Static assets](https://developers.cloudflare.com/workers/s
 
 ## Relationship to development
 
-The widgets and development source remain in `../david-worlds`. This checkout is the independent production homepage. Review any future content promotion rather than overwriting the production folder with the older development export script, which predates this standalone hosting configuration. Changes here do not publish the widget Lab.
+The widgets and development source remain in `../david-worlds`. This checkout is the independent production homepage. David approved the first Little things release from development commit `291f35630f56993677ceed7fa03875c60ba6b717` on November 16, 2026. The released files are `public/research/companions.*`, `public/research/bottom-detour.js`, the creature/dino modules in `public/snippets/`, and their seven sprite sheets plus the Chromium license in `public/assets/snippets/`. The production shared module omits the lab font loader and unrelated eager image loads.
+
+Review future promotions explicitly; do not use the older development export script, which predates this standalone hosting configuration. Preserve the approved academic content, custom domain, current creature artwork, and dino behavior. Changes here do not publish the widget Lab.
