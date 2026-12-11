@@ -40,7 +40,7 @@ The visible template/date footer was removed at David's request; original templa
 
 December 2026 publication additions:
 LISMO: https://listen-speak-move.github.io/ and https://arxiv.org/abs/2612.12202
-Thumbnail: https://listen-speak-move.github.io/static/videos/a2_robot.jpg (hardware demo poster).
+Thumbnail: https://listen-speak-move.github.io/static/images/teaser.jpg (cropped from panel a, Listen and speak).
 MaD-WAM: https://mad-wam.github.io/ and https://arxiv.org/abs/2612.07090
-Thumbnail: https://mad-wam.github.io/assets/cube-in-cup-rtc.jpg (cube-in-cup demo poster).
+Thumbnail: https://mad-wam.github.io/assets/teaser.png (three decoding steps from the joint-generation row, arranged using the overview camera and its accompanying action traces).
 Mulligan workshop awards: https://ankile.com/ and https://learn-at-deploy.github.io/
