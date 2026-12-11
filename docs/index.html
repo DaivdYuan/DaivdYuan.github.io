@@ -45,8 +45,10 @@
           <section class="section-copy" id="news" aria-labelledby="news-title">
             <h2 id="news-title">News</h2>
             <ul class="news">
+              <li><time datetime="2026-12-07">Dec 07, 2026</time><span>Our <a href="#lismo">LISMO</a> preprint is out. Watch the humanoid <a href="https://listen-speak-move.github.io/#robots">demonstrations</a> of speaking and listening.</span></li>
+              <li><time datetime="2026-12-04">Dec 04, 2026</time><span>We released <a href="#mad-wam">MaD-WAM</a>, a world-action model that learns from robot actions and video.</span></li>
               <li><time datetime="2026-11-12">Nov 12, 2026</time><span><a href="#openwam">OpenWAM</a> received the <strong class="paper-award">Best Position Paper</strong> award at the CoRL 2026 <a href="https://do-robots-need-world-models.github.io/">“Do Robots Need World Models?”</a> workshop.</span></li>
-              <li><time datetime="2026-11-12">Nov 12, 2026</time><span><a href="#mulligan">Mulligan</a> received the <strong class="paper-award">Best Paper</strong> award at the CoRL 2026 <a href="https://workshop.oopsie-data.com/">“Oops, I Erred”</a> workshop.</span></li>
+              <li><time datetime="2026-11-12">Nov 12, 2026</time><span><a href="#mulligan">Mulligan</a> won <strong class="paper-award">Best Paper</strong> at two CoRL 2026 workshops, <a href="https://learn-at-deploy.github.io/">Learn@Deploy</a> and <a href="https://workshop.oopsie-data.com/">“Oops, I Erred”</a>.</span></li>
               <li><time datetime="2026-10-06">Oct 06, 2026</time><span>Our new preprint, <a href="#openwam">OpenWAM</a>, is out, with code and a project page.</span></li>
               <li><time datetime="2026-10-05">Oct 05, 2026</time><span><a href="#mulligan">Mulligan</a> is out: making every round of supervised robot learning count.</span></li>
             </ul>
@@ -56,6 +58,54 @@
               <h2 id="research-title">Research</h2>
             </div>
             <table role="presentation" class="publications"><tbody>
+            <tr class="publication" id="lismo">
+              <td class="paper-image">
+                <a href="https://listen-speak-move.github.io/" tabindex="-1" aria-hidden="true"><img src="assets/lismo.jpg" alt="A humanoid robot in the LISMO hardware demonstration" width="160" height="120" loading="lazy"></a>
+              </td>
+              <td class="paper-copy">
+                <h3 class="papertitle"><a href="https://arxiv.org/abs/2612.12202">Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids</a></h3>
+                <p class="paper-authors"><strong>David D. Yuan*</strong>, Juze Zhang*, Heng Yu*, Ali Sartaz Khan, Nihar Mudigonda, Logan Wang, Yue Zhao, Ehsan Adeli</p>
+                <div class="paper-meta">
+                  <p class="paper-venue"><em>arXiv preprint</em>, 2026</p>
+                </div>
+                <p class="paper-description">LISMO generates face, hand, and body movements for avatars and humanoids as they speak or listen. Each body region can move more or less on the same speech.</p>
+                <p class="paper-links"><a href="https://listen-speak-move.github.io/">project page</a> <a href="https://arxiv.org/abs/2612.12202">paper</a> <a href="https://listen-speak-move.github.io/#video">video</a></p>
+<details><summary>BibTeX<span class="sr-only"> for Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids</span></summary><pre>@misc{yuan2026lismo,
+  title = {{Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids}},
+  author = {David D. Yuan and Juze Zhang and Heng Yu and Ali Sartaz Khan and Nihar Mudigonda and Logan Wang and Yue Zhao and Ehsan Adeli},
+  year = {2026},
+  eprint = {2612.12202},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.12202}
+}</pre></details>
+                <p class="contribution">* Equal contribution</p>
+              </td>
+            </tr>
+            <tr class="publication" id="mad-wam">
+              <td class="paper-image">
+                <a href="https://mad-wam.github.io/" tabindex="-1" aria-hidden="true"><img src="assets/mad-wam.jpg" alt="Two robot arms with a cube and cup in a MaD-WAM experiment" width="160" height="120" loading="lazy"></a>
+              </td>
+              <td class="paper-copy">
+                <h3 class="papertitle"><a href="https://arxiv.org/abs/2612.07090">MaD-WAM: Unified Masked Discrete World-Action Modeling</a></h3>
+                <p class="paper-authors">Heng Yu*, Alan Zhang*, <strong>David D. Yuan</strong>, Juze Zhang, Ehsan Adeli</p>
+                <div class="paper-meta">
+                  <p class="paper-venue"><em>arXiv preprint</em>, 2026</p>
+                </div>
+                <p class="paper-description">A single model predicts what a robot will see after an action, infers actions from video, and generates actions and future frames together to control a robot.</p>
+                <p class="paper-links"><a href="https://mad-wam.github.io/">project page</a> <a href="https://arxiv.org/abs/2612.07090">paper</a></p>
+<details><summary>BibTeX<span class="sr-only"> for MaD-WAM: Unified Masked Discrete World-Action Modeling</span></summary><pre>@misc{yu2026madwam,
+  title = {{MaD-WAM: Unified Masked Discrete World-Action Modeling}},
+  author = {Heng Yu and Alan Zhang and David D. Yuan and Juze Zhang and Ehsan Adeli},
+  year = {2026},
+  eprint = {2612.07090},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.07090}
+}</pre></details>
+                <p class="contribution">* Equal contribution</p>
+              </td>
+            </tr>
             <tr class="publication" id="openwam">
               <td class="paper-image">
                 <a href="https://openwam.stanford.edu/" tabindex="-1" aria-hidden="true"><img src="assets/openwam.jpg" alt="An OpenWAM robot lifting bread during a manipulation task" width="160" height="120" loading="lazy"></a>
@@ -89,9 +139,9 @@
                 <p class="paper-authors">Lars Ankile, Perry Dong, Rohan Bhowmik, Aneesh Muppidi, <strong>David D. Yuan</strong>, Shuran Song, Chelsea Finn</p>
                 <div class="paper-meta">
                   <p class="paper-status"><em>In submission; and</em></p>
-                  <p class="paper-venue">CoRL 2026 Workshop: <a href="https://workshop.oopsie-data.com/">Oops, I Erred</a></p>
+                  <p class="paper-venue">CoRL 2026 workshops: <a href="https://learn-at-deploy.github.io/">Learn@Deploy</a> and <a href="https://workshop.oopsie-data.com/">Oops, I Erred</a></p>
                 </div>
-                <p class="paper-honor"><strong class="paper-award">Best Paper</strong></p>
+                <p class="paper-honor"><strong class="paper-award">Best Paper at both workshops</strong></p>
                 <p class="paper-description">Directing human-supervised data collection toward failures and unexplored states to improve real-world manipulation more efficiently.</p>
                 <p class="paper-links"><a href="https://mulligan.page/">project page</a> <a href="https://arxiv.org/abs/2610.05882">paper</a> <a href="https://github.com/ankile/mulligan">code</a></p>
 <details><summary>BibTeX<span class="sr-only"> for Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning</span></summary><pre>@misc{mulligan2026,

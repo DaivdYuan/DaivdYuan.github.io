@@ -37,3 +37,10 @@ Award typography follows the compact red distinctions used in Jon Barron's acade
 
 2026-11-16 Little things release: David approved promoting the page slugcat, independent birds, Little things switch, and bottom dino run from development commit 291f35630f56993677ceed7fa03875c60ba6b717. The optional illustrations and interactions run entirely in the browser. The creature artwork was generated and iterated with David, referencing Rain World's slugcat and Hollow Knight: Silksong's Brushflit. The Chromium dinosaur game sprites retain their BSD-style license in assets/snippets/CHROMIUM-LICENSE.txt.
 The visible template/date footer was removed at David's request; original template provenance and permission remain in templates/jon-barron/.
+
+December 2026 publication additions:
+LISMO: https://listen-speak-move.github.io/ and https://arxiv.org/abs/2612.12202
+Thumbnail: https://listen-speak-move.github.io/static/videos/a2_robot.jpg (hardware demo poster).
+MaD-WAM: https://mad-wam.github.io/ and https://arxiv.org/abs/2612.07090
+Thumbnail: https://mad-wam.github.io/assets/cube-in-cup-rtc.jpg (cube-in-cup demo poster).
+Mulligan workshop awards: https://ankile.com/ and https://learn-at-deploy.github.io/
